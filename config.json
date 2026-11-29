@@ -1,6 +1,6 @@
 {
   "outdir": "./output",
-  "clientID": "0d575405-d47d-4e8f-ba33-b32b8914ee5d",
+  "clientID": "9e307220-caf3-461f-ae58-0591cc46edc4",
   "mapping": {
     "us": "45.50.96.71",
     "uk": "51.89.255.67",
@@ -22,5 +22,5 @@
   "ondemand": false,
   "vlcopts": false,
   "pipeopts": false,
-  "_client_id_rotated_at": "2026-11-28T08:03:30.282Z"
+  "_client_id_rotated_at": "2026-11-29T01:24:27.156Z"
 }
